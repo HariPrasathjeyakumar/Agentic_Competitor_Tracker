@@ -12,7 +12,7 @@
     "invalid_evidence": 0,
     "parse_failed": 0
   },
-  "llm_calls": 3,
+  "llm_calls": 0,
   "approx_tokens": 2489,
   "events": [
     {
@@ -20,7 +20,7 @@
       "competitor": "Locus",
       "page": "changelog",
       "as_of": "2026-11-30",
-      "detected_at": "2026-11-28T06:50:59.436494+00:00",
+      "detected_at": "2026-12-05T02:50:38.465820+00:00",
       "classifier": {
         "is_feature_launch": true,
         "category": "new_feature",
@@ -60,5 +60,5 @@
   "digests": [
     "[MEDIUM] Locus: AI-powered meeting notes (strategist: differentiate, contested: yes)"
   ],
-  "ran_at": "2026-11-28T06:51:02.728522+00:00"
+  "ran_at": "2026-12-05T02:50:38.472996+00:00"
 }
