@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-11-30",
+  "as_of": "2026-12-27",
   "ablation": "full",
   "dry_run": false,
   "pages_checked": 2,
@@ -12,38 +12,38 @@
     "invalid_evidence": 0,
     "parse_failed": 0
   },
-  "llm_calls": 0,
-  "approx_tokens": 2489,
+  "llm_calls": 3,
+  "approx_tokens": 2376,
   "events": [
     {
-      "event_id": "121e74fc907e",
+      "event_id": "843a85390549",
       "competitor": "Locus",
       "page": "changelog",
-      "as_of": "2026-11-30",
-      "detected_at": "2026-12-05T02:50:38.465820+00:00",
+      "as_of": "2026-12-27",
+      "detected_at": "2026-12-27T14:47:33.146709+00:00",
       "classifier": {
         "is_feature_launch": true,
         "category": "new_feature",
-        "feature_name": "AI-powered meeting notes",
-        "confidence": 0.99
+        "feature_name": "unlimited message history",
+        "confidence": 0.97
       },
       "analyst": {
-        "threat_level": "MEDIUM",
-        "reasoning": "Locus’s AI‑powered meeting notes add a new capability that operates within TeamChat’s existing channels and threads workflow. It does not duplicate a core feature such as file sharing or integrations, but it enhances the same communication channels TeamChat already supports, thereby improving a workflow TeamChat serves. According to the rules, this qualifies as a MEDIUM threat.",
-        "evidence_quote": "Starting today, Team plan members can generate AI meeting notes from any channel thread, with decisions and action items extracted automatically and posted back to the thread.",
-        "overlaps_roadmap_item": "Channels and threads",
-        "confidence": 0.9
+        "threat_level": "HIGH",
+        "reasoning": "Locus is offering unlimited message history on a free tier, directly duplicating TeamChat’s Pro plan feature of unlimited message history. This gives competitors a comparable capability at no cost, undermining TeamChat’s value proposition for that feature. The overlap is a key feature of TeamChat’s roadmap.",
+        "evidence_quote": "Starting today, our product releases the free tire plan with unlimited message history .",
+        "overlaps_roadmap_item": "Pro plan with unlimited message history",
+        "confidence": 0.95
       },
       "strategist": {
         "recommendation": "differentiate",
         "actions": [
-          "Highlight TeamChat’s end‑to‑end encryption and zero‑logging policy in all marketing materials and onboarding flows.",
-          "Release a local‑only storage option for sensitive files to reinforce privacy advantage.",
-          "Launch a targeted outreach campaign to engineering teams that prioritize compliance, showcasing TeamChat’s privacy certifications.",
-          "Host a privacy and security webinar with industry experts to position TeamChat as the privacy‑first choice."
+          "Launch a privacy‑first marketing campaign highlighting end‑to‑end encryption and data residency controls.",
+          "Introduce a free tier with limited history but enhanced privacy controls to retain privacy‑conscious users.",
+          "Host a privacy‑audit webinar for engineering teams to showcase compliance and security certifications.",
+          "Add a quick‑setup wizard that auto‑configures privacy settings during onboarding."
         ],
         "contests_analyst": true,
-        "contest_reason": "TeamChat’s end‑to‑end encryption and zero‑logging policy give it a privacy advantage that Locus’s AI meeting notes do not address, reducing the competitive threat."
+        "contest_reason": "TeamChat’s strong privacy focus and simple setup differentiate it from Locus, which may not prioritize privacy. This could lower the threat because privacy‑conscious customers will still choose TeamChat."
       },
       "status": "confirmed",
       "contested": true,
@@ -54,11 +54,11 @@
       },
       "ablation": "full",
       "status_reason": "Feature launch verified and strategic action recorded.",
-      "tokens_approx": 2489
+      "tokens_approx": 2376
     }
   ],
   "digests": [
-    "[MEDIUM] Locus: AI-powered meeting notes (strategist: differentiate, contested: yes)"
+    "[HIGH] Locus: unlimited message history (strategist: differentiate, contested: yes)"
   ],
-  "ran_at": "2026-12-05T02:50:38.472996+00:00"
+  "ran_at": "2026-12-27T14:47:36.383964+00:00"
 }
